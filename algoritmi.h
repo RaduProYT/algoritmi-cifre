@@ -5,6 +5,15 @@
 
 using namespace std;
 
+// 1234
+
+// n=0   n>0   n/10    nr
+//  nu   da    123     1
+//  nu   da    12      2
+//  nu   da    1       3
+//  nu   da    0       4
+//  da
+
 int nrCifre(int n)
 {
     if (n == 0)

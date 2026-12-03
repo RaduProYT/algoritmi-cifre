@@ -17,17 +17,7 @@ using namespace std;
 //      nu
 //  return 35
 
-int suma_cifre(int n)
-{
-    int suma = 0;
-    while (n != 0)
-    {
-        int cifra = n % 10;
-        suma += cifra;
-        n = n / 10;
-    }
-    return suma;
-}
+
 
 int contor_cifre(int n)
 {
@@ -40,21 +30,4 @@ int contor_cifre(int n)
     }
     ct = ct;
     return ct;
-}
-
-//
-//
-//
-
-void solutie2()
-{
-   
-
-    int ct1 = contor_cifre(4738);
-    int ct2 = contor_cifre(7);
-
-    int ct3 = contor_cifre(0);
-    int ct4 = contor_cifre(100);
-
-    cout<<"4738 -> "<<pow(10,ct1-1)<<endl;
 }

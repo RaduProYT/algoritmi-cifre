@@ -2,7 +2,5 @@
 #include "suma-cifre.h"
 
 int main(){
-
-  sol2();
+  sol3();
 }
-

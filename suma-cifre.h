@@ -59,3 +59,44 @@ void sol2() {
     cout<<"7 -> "<<suma_pozitii_impare(7)<<endl;
     cout<<"0 -> "<<suma_pozitii_impare(0)<<endl;
 }
+
+// Scrie o funcție care primește o sumă s (cel mult 81) și întoarce cel mai mic număr ale cărui cifre au suma s
+
+//functie ce returneaza suma cifrelor unui numar dat
+
+int suma_cifre_numar(int numar) {
+    int suma=0;
+    while(numar!=0) {
+        int ultcifra = numar%10;
+        suma = ultcifra+suma;
+        numar=numar/10;
+    }
+    return suma;
+}
+
+int numar_minim_cu_suma(int suma){
+    if(suma==0){
+        return 0;
+    }
+     int n=10;
+     while(suma!=suma_cifre_numar(n)){
+        n++;
+     }
+     return n;
+}
+void sol3() {
+    cout<<"17 -> "<<numar_minim_cu_suma(17)<<endl;
+    cout<<"5 -> "<<numar_minim_cu_suma(5)<<endl;
+    cout<<"27 -> "<<numar_minim_cu_suma(27)<<endl;
+    cout<<"0 -> "<<numar_minim_cu_suma(0)<<endl;
+    cout<<"10 -> "<<numar_minim_cu_suma(10)<<endl;
+}
+
+
+
+int suma_cifre_intoarse(int s) {
+    if(s<=81) {
+        //
+    }
+    return 0;
+}
