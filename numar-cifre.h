@@ -21,6 +21,9 @@ using namespace std;
 
 int contor_cifre(int n)
 {
+    if(n==0){
+        return 1;
+    }
     int ct = 0;
     while (n != 0)
     {
@@ -30,4 +33,54 @@ int contor_cifre(int n)
     }
     ct = ct;
     return ct;
+}
+
+// Scrie o funcție care primește două numere și întoarce pe cel cu mai multe cifre. La egalitate, îl întoarce pe primul.
+
+int cele_mai_multe_cifre(int a, int b) {
+    int ctCifreA=contor_cifre(a);
+    int ctCifreB=contor_cifre(b);
+    if(ctCifreA>=ctCifreB){
+        return a;
+    }
+    return b;
+}
+
+void sol4() {
+    cout<<"a = 4738, b = 52 -> "<<cele_mai_multe_cifre(4738, 52)<<endl;
+    cout<<"a = 7, b = 12 -> "<<cele_mai_multe_cifre(7, 12)<<endl;
+    cout<<"a = 0, b = 5 -> "<<cele_mai_multe_cifre(0, 5)<<endl;
+    cout<<"a = 90, b = 31 -> "<<cele_mai_multe_cifre(90, 31)<<endl;
+
+}
+
+// Scrie o funcție care primește un număr și o poziție k, numărată de la stânga începând de la 1, și întoarce
+ //cifra de pe poziția aia. Dacă numărul nu are atâtea cifre, întoarce -1.
+ //    12345 
+// n = 18796 , k = 2  -> 8
+// 6 = 4   
+int pozitie_cifra_de_la_stanga(int n, int k) {
+    int ctCif = contor_cifre(n); //poz1
+    int poz=ctCif;
+    if(n==0&&k==1){
+        return 0;
+
+    }
+    while(n!=0){
+        int uc=n%10;
+        if(poz==k){
+            return uc;
+        }
+        poz--;
+        n=n/10;
+    }
+    return -1;
+}
+
+void sol5() {
+    cout<<"n = 18796 , k = 2 -> "<<pozitie_cifra_de_la_stanga(18796, 2)<<endl;
+    cout<<"n = 18796 , k = 5 -> "<<pozitie_cifra_de_la_stanga(18796, 5)<<endl;
+    cout<<"n = 18796 , k = 6 -> "<<pozitie_cifra_de_la_stanga(18796, 6)<<endl;
+    cout<<"n = 7 , k = 1 -> "<<pozitie_cifra_de_la_stanga(7, 1)<<endl;
+    cout<<"n = 0 , k = 1 -> "<<pozitie_cifra_de_la_stanga(0, 1)<<endl;
 }
