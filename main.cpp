@@ -1,8 +1,8 @@
-#include "numar-cifre.h"
-
+// #include "numar-cifre.h"
+#include "suma-cifre.h"
 
 int main(){
 
-   solutie2();
+  sol2();
 }
 

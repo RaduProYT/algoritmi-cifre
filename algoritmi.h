@@ -21,6 +21,14 @@ int nrCifre(int n)
 
     return nr;
 }
+// suma  n
+// n=1234
+// n>0   suma   n
+//  da    4    123
+//  da    7    12
+//  da    9    1
+//  da    10   0
+//  nu  
 
 int sumaCifre(int n)
 {
