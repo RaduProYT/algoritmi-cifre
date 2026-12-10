@@ -1,6 +1,7 @@
-#include "numar-cifre.h"
+//#include "numar-cifre.h"
 //#include "suma-cifre.h"
+#include "produs-cifre.h"
 
 int main(){
-  sol5();
+  sol1();
 }

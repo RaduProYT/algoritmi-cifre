@@ -84,3 +84,17 @@ void sol5() {
     cout<<"n = 7 , k = 1 -> "<<pozitie_cifra_de_la_stanga(7, 1)<<endl;
     cout<<"n = 0 , k = 1 -> "<<pozitie_cifra_de_la_stanga(0, 1)<<endl;
 }
+
+// Scrie o funcție care păstrează doar prima jumătate a cifrelor numărului. Dacă numărul are un număr impar
+// de cifre, //?cifra din mijloc rămâne în ea
+
+//123456->123
+
+void primele_cifre(int n) {
+    int cifra;
+    while(n!=0) {
+        cifra = n%10;
+        n=n%10;
+        //?
+    }
+}

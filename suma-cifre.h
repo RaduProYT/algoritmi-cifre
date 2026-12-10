@@ -100,3 +100,4 @@ int suma_cifre_intoarse(int s) {
     }
     return 0;
 }
+
