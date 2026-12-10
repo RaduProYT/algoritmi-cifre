@@ -77,7 +77,7 @@ int pozitie_cifra_de_la_stanga(int n, int k) {
     return -1;
 }
 
-void sol5() {
+void so5() {
     cout<<"n = 18796 , k = 2 -> "<<pozitie_cifra_de_la_stanga(18796, 2)<<endl;
     cout<<"n = 18796 , k = 5 -> "<<pozitie_cifra_de_la_stanga(18796, 5)<<endl;
     cout<<"n = 18796 , k = 6 -> "<<pozitie_cifra_de_la_stanga(18796, 6)<<endl;
@@ -136,3 +136,43 @@ void solutie15() {
 //10      ->  1
 //7       ->  7
 //0       -> 0
+
+//Scrie o funcție care primește un număr și o poziție k, numărată de la stânga începând de la 1, și întoarce
+//cifra de pe poziția aia. Dacă numărul nu are atâtea cifre, întoarce -1.
+//01234    43210  poz=0  poz=5 
+//43267
+
+//n=18796 k=2
+// poz   poz<k   uc    poz==k    poz    n
+//  5      da    6       nu       4    1879
+//  4      da    9       nu       3    187
+//  3      da    7       nu       2    18
+//  2      da    8       da
+//return 8      
+
+int numar_de_la_stanga(int n, int k) {
+    if(n==0){
+        return 0;
+    }
+    int poz=nrCifre(n);
+    if(poz<k) {
+        return -1;
+    }
+    while(n!=0) {
+        int uc=n%10;
+        if(poz==k){
+            return uc;
+        }
+        poz--;
+        n=n/10;
+    }
+    return -1;
+}
+
+void sol13() {
+    cout<<"n = 18796 , k = 2  -> "<<numar_de_la_stanga(18796, 2)<<endl;
+    cout<<"n = 18796 , k = 5  -> "<<numar_de_la_stanga(18796, 5)<<endl;
+    cout<<"n = 18796 , k = 6  -> "<<numar_de_la_stanga(18796, 6)<<endl;
+    cout<<"n = 7 , k = 1  -> "<<numar_de_la_stanga(7, 1)<<endl;
+    cout<<"n = 0 , k = 1  -> "<<numar_de_la_stanga(0, 1)<<endl;
+}

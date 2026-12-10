@@ -3,5 +3,5 @@
 //#include "produs-cifre.h"
 
 int main(){
-  
+  sol13();
 }
