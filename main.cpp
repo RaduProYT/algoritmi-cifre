@@ -4,5 +4,5 @@
 #include "cifra-maxima-minima.h"
 
 int main(){
-  solutie41();
+  sol42();
 }
