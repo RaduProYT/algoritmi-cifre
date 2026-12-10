@@ -85,16 +85,54 @@ void sol5() {
     cout<<"n = 0 , k = 1 -> "<<pozitie_cifra_de_la_stanga(0, 1)<<endl;
 }
 
-// Scrie o funcție care păstrează doar prima jumătate a cifrelor numărului. Dacă numărul are un număr impar
-// de cifre, //?cifra din mijloc rămâne în ea
-
 //123456->123
 
-void primele_cifre(int n) {
-    int cifra;
+//functie ce returneaza numarul de cifre
+
+int nrCifre(int n) {
+    int sumaCifre=0;
     while(n!=0) {
-        cifra = n%10;
-        n=n%10;
-        //?
+        sumaCifre++;
+        n=n/10;
     }
+    return sumaCifre;
 }
+
+//functie ce imi returneaza pozitia jumattatii unui numar
+//543210             
+//129543
+//6543210
+//7129543
+// 7129543/10000=>712
+
+// Scrie o funcție care păstrează doar prima jumătate a cifrelor numărului. Dacă numărul are un număr impar
+// de cifre, //?cifra din mijloc rămâne în ea
+//1234
+//12
+//12345
+int primele_cifre(int n) {
+    if(n==0) {
+        return 0;
+    }
+    if(n/10==0){
+        return n;
+    }
+      int numarCifre = nrCifre(n);
+      int poz=numarCifre/2;
+      n=n/pow(10,poz);
+      return n;
+}
+
+void solutie15() {
+    cout<<"123456 -> "<<primele_cifre(123456)<<endl;
+    cout<<"12345 -> "<<primele_cifre(12345)<<endl;
+    cout<<"10 -> "<<primele_cifre(10)<<endl;
+    cout<<"7 -> "<<primele_cifre(7)<<endl;
+    cout<<"0 -> "<<primele_cifre(0)<<endl;
+}
+
+//123456  ->  123
+//12345   ->  123
+//10      ->  1
+//7       ->  7
+//0       -> 0
